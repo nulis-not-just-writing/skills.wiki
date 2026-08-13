@@ -1,17 +1,31 @@
-**[Beranda](Home)**
+**[Home](Home)** · [Bahasa Indonesia](ID-Beranda)
 
-**Mulai**
-- [Pemasangan](Pemasangan)
-- [Alur kerja](Alur-kerja)
-- [Prasyarat](Prasyarat)
+**Start**
+- [Installation](Installation)
+- [Workflow](Workflow)
+- [Requirements](Requirements)
 
-**Skill**
+**Skills**
 - [nulis](nulis)
 - [polish-manuscript](polish-manuscript)
 - [submit](submit)
 - [revisi](revisi)
 - [slr-cowork](slr-cowork)
 
-**Lain**
-- [Tanya jawab](Tanya-jawab)
-- [Lisensi](Lisensi)
+**More**
+- [FAQ](FAQ)
+- [Licence](Licence)
+
+---
+
+**[Bahasa Indonesia](ID-Beranda)**
+- [Pemasangan](ID-Pemasangan)
+- [Alur kerja](ID-Alur-kerja)
+- [Prasyarat](ID-Prasyarat)
+- [nulis](ID-nulis)
+- [polish-manuscript](ID-polish-manuscript)
+- [submit](ID-submit)
+- [revisi](ID-revisi)
+- [slr-cowork](ID-slr-cowork)
+- [Tanya jawab](ID-Tanya-jawab)
+- [Lisensi](ID-Lisensi)

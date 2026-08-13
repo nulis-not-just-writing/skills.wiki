@@ -1,5 +1,7 @@
 # Tanya jawab
 
+*[Read this in English](FAQ)*
+
 ## Apakah harus memasang kelimanya?
 
 Tidak. **Tiap skill berfungsi penuh sendirian.** Pasang yang Anda perlukan. Bila tetangganya ada,
@@ -20,7 +22,7 @@ apa pun: semua skrip stdlib-only.
 ## Semua rujukan saya tiba-tiba `UNVERIFIED`. Naskah saya bermasalah?
 
 Hampir pasti **bukan**. Curigai sertifikat CA dulu — Python dari python.org di macOS tidak
-membawanya, dan akibatnya semua lookup gagal serentak. Lihat [Prasyarat](Prasyarat).
+membawanya, dan akibatnya semua lookup gagal serentak. Lihat [Prasyarat](ID-Prasyarat).
 
 Kegagalan jaringan **bukan temuan naskah**.
 
@@ -45,19 +47,18 @@ menyatakan keterbatasan cakupan di Limitations.
 Bisa, penuh. **Skill membalas dalam bahasa yang Anda pakai bertanya** — tulis dalam bahasa
 Inggris, dijawab bahasa Inggris.
 
-Isi berkas skill-nya memang berbahasa Indonesia, tetapi teks itu **instruksi untuk model**, bukan
-untuk Anda; Claude membacanya dan menjawab dalam bahasa Anda. Anda tidak perlu membacanya sama
-sekali.
+Dokumentasi ini pun tersedia dua bahasa — halaman Inggris ada di
+[`docs/`](Home), Indonesia di `docs/id/`.
 
-Batas nyatanya: **dokumentasi di `docs/` ini berbahasa Indonesia.** Bila Anda ingin membaca
-panduannya — bukan sekadar memakai skill-nya — Anda perlu terjemahan. Ringkasan berbahasa Inggris
-ada di [`README.en.md`](https://github.com/nulis-not-just-writing/skills/blob/main/README.en.md).
+Yang masih berbahasa Indonesia hanyalah **isi berkas skill-nya sendiri**. Teks itu **instruksi
+untuk model**, bukan untuk Anda; Claude membacanya lalu menjawab dalam bahasa Anda. Anda tidak
+perlu membacanya sama sekali.
 
 ## Boleh dipakai untuk pelatihan berbayar?
 
 **Tidak, tanpa izin.** Lisensinya CC BY-NC 4.0 — non-komersial. Untuk riset dan pengajaran
 (termasuk kelas reguler di kampus) tidak perlu izin apa pun; cukup cantumkan sumbernya. Lihat
-[Lisensi](Lisensi).
+[Lisensi](ID-Lisensi).
 
 ## Boleh saya ubah dan sebarkan versi saya sendiri?
 
