@@ -2,8 +2,8 @@
 
 *[Read this in English](Home)*
 
-Lima skill untuk menulis, memoles, menyubmit, dan merevisi artikel jurnal berstandar Q1
-(Scopus/WoS) — plus satu untuk menjalankan *systematic literature review* dari nol sampai
+Enam skill untuk menulis, memfigurkan, memoles, menyubmit, dan merevisi artikel jurnal berstandar
+Q1 (Scopus/WoS) — termasuk satu yang menjalankan *systematic literature review* dari nol sampai
 manuskrip siap kirim.
 
 **Bahasa kerjanya mengikuti bahasa Anda** — tanya dalam bahasa Indonesia, dijawab Indonesia;
@@ -24,6 +24,8 @@ Mulai dari keadaan Anda sekarang, bukan dari nama skill-nya.
 | Keadaan Anda | Skill |
 |---|---|
 | Punya data dan hasil, belum tahu cara menyusunnya jadi artikel | **[nulis](ID-nulis)** |
+| Figur Anda berakhir jadi bar chart semua, atau reviewer bilang figurnya tidak informatif | **[visualisasi-data](ID-visualisasi-data)** |
+| Butuh figur sesuai spesifikasi jurnal untuk `.tex` atau `.docx` — lebar kolom, font, 300 dpi | **[visualisasi-data](ID-visualisasi-data)** |
 | Draf sudah jadi tapi terasa kaku, bertele-tele, atau "berbau AI" | **[polish-manuscript](ID-polish-manuscript)** |
 | Naskah dianggap selesai, mau dikirim ke jurnal | **[submit](ID-submit)** |
 | Naskah pernah ditolak tanpa direview, tidak tahu kenapa | **[submit](ID-submit)** |
@@ -31,7 +33,7 @@ Mulai dari keadaan Anda sekarang, bukan dari nama skill-nya.
 | Mau menulis tinjauan sistematis / *systematic review* | **[slr-cowork](ID-slr-cowork)** |
 | Reviewer bilang metode SLR Anda tidak dapat dipertahankan | **[slr-cowork](ID-slr-cowork)** |
 
-Belum yakin? Lihat **[Alur kerja](ID-Alur-kerja)** — bagaimana kelimanya saling menyambung.
+Belum yakin? Lihat **[Alur kerja](ID-Alur-kerja)** — bagaimana keenamnya saling menyambung.
 
 ## Apa yang dikerjakan masing-masing
 
@@ -39,6 +41,12 @@ Belum yakin? Lihat **[Alur kerja](ID-Alur-kerja)** — bagaimana kelimanya salin
 memetakan gap → RQ → desain → hasil → kontribusi sebagai satu baris per RQ yang tembus lima
 section, dan mengalibrasi seberapa berani klaim boleh dinyatakan di bidang Anda. Empat mode:
 outline, menyusun section, mengaudit draf yang sudah ada, memperbaiki bagian tertentu.
+
+**[visualisasi-data](ID-visualisasi-data)** — *figur*. Memilih bentuk visual dari apa yang satu
+baris data itu *sebenarnya* — posisi di kulit kepala jadi topografi, wilayah jadi peta, studi dalam
+sintesis jadi forest plot — alih-alih jatuh ke bar chart. Lalu menahan figurnya pada fidelitas data,
+sebaran yang tampak, aman buta warna, dan spesifikasi cetak jurnal. Empat belas rute domain, plus
+tabel struktur data supaya bidang yang tidak terdaftar tidak pernah jadi jalan buntu.
 
 **[polish-manuscript](ID-polish-manuscript)** — *prosa*. Audit sepuluh dimensi atas draf yang
 strukturnya sudah benar. Cirinya yang paling membedakan adalah **gerbang fidelitas**: tiap angka
